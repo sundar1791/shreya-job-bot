@@ -1,57 +1,47 @@
 {
-  "last_scan": "2026-12-15T04:18:39.726700+00:00",
+  "last_scan": "2026-12-28T18:22:33.250120+00:00",
   "companies_scanned": 20,
-  "total_found": 5,
-  "new_this_run": 5,
+  "total_found": 4,
+  "new_this_run": 4,
   "jobs": [
     {
-      "title": "Distribution Marketplace Program Specialist",
-      "company": "AvePoint",
-      "url": "https://uk.indeed.com/Marketplace-Operations-Specialist-jobs",
+      "title": "Marketplace Development & Operations Manager",
+      "company": "ASOS.com",
+      "url": "https://huntukvisasponsors.com/job/marketplace-development-operations-manager-at-asos-com-d1yfr9sss6ao",
       "location": "London",
-      "date_posted": "2026-11-15",
-      "why_relevant": "Channel and marketplace operations specialist role covering distribution programs, partner operations and go-to-market, aligning with Shreya's vendor/partner onboarding and platform operations expertise.",
-      "found_at": "2026-12-15",
+      "date_posted": "2026-12-17",
+      "why_relevant": "Directly owns end-to-end onboarding of new brand partners onto ASOS Marketplace, process/tooling improvement, and launch-readiness \u2014 a near-exact match for Shreya's vendor onboarding and platform operations background.",
+      "found_at": "2026-12-28",
       "source": "Claude Web Search"
     },
     {
-      "title": "Digital Retail Operations Manager \u2013 Online Returns",
-      "company": "Marks & Spencer",
-      "url": "https://www.simplyhired.co.uk/search?q=marks+and+spencer%27s&l=london",
+      "title": "Ecommerce Content Coordinator",
+      "company": "Boden",
+      "url": "https://uk.fashionjobs.com/job/boden/Ecommerce-content-coordinator,12417604.html",
+      "location": "London",
+      "date_posted": "2026-12-05",
+      "why_relevant": "Content operations role managing website product content publication and digital growth across international storefronts, relevant to Shreya's content controls, SEO accuracy, and training delivery background.",
+      "found_at": "2026-12-28",
+      "source": "Claude Web Search"
+    },
+    {
+      "title": "Interim Partner Implementation Manager",
+      "company": "Farfetch",
+      "url": "https://uk.fashionjobs.com/careers/farfetch.html",
       "location": "London",
       "date_posted": "2026-12-01",
-      "why_relevant": "M&S digital retail operations manager role focused on online returns processes, sitting within a priority target company and mapping to Shreya's platform operations, process redesign, and SLA management experience.",
-      "found_at": "2026-12-15",
+      "why_relevant": "Farfetch luxury marketplace role covering partner UAT, data-flow troubleshooting, and go-live readiness \u2014 aligns closely with Shreya's platform migration and UAT delivery experience at Lowe's.",
+      "found_at": "2026-12-28",
       "source": "Claude Web Search"
     },
     {
-      "title": "Operations & Ecommerce Coordinator",
-      "company": "Tagged Resources Ltd",
-      "url": "https://jobs.cu-fc.com/jobs/ecommerce-operations-london/3111857236-2",
+      "title": "Merchant Onboarding & Activation Executive",
+      "company": "InPost UK",
+      "url": "https://www.totaljobs.com/jobs/client-onboarding",
       "location": "London",
-      "date_posted": "2026-12-09",
-      "why_relevant": "Permanent London role combining ecommerce operations and stock/inventory coordination for a growing fashion and lifestyle business, relevant to Shreya's operational process and platform management skills.",
-      "found_at": "2026-12-15",
-      "source": "Claude Web Search"
-    },
-    {
-      "title": "Ecommerce Service Delivery and System Operation Specialist",
-      "company": "UNIQLO",
-      "url": "https://www.glassdoor.co.uk/Job/uk-ec-operations-jobs-SRCH_IL.0,2_IN2_KO3,16.htm",
-      "location": "London",
-      "date_posted": "2026-11-01",
-      "why_relevant": "Owns day-to-day running of an in-house digital e-commerce platform and service delivery for EU market, strongly aligned with Shreya's platform operations and cross-functional collaboration background.",
-      "found_at": "2026-12-15",
-      "source": "Claude Web Search"
-    },
-    {
-      "title": "eCommerce Operations Specialist",
-      "company": "Zwift",
-      "url": "https://huntukvisasponsors.com/job/ecommerce-operations-specialist-2hoci6ex4ht1",
-      "location": "London Bridge",
-      "date_posted": "2026-10-22",
-      "why_relevant": "Hands-on catalogue maintenance, product listings, promotions, and store accuracy role at a fitness-tech e-commerce platform \u2014 directly maps to Shreya's catalogue operations and platform management experience.",
-      "found_at": "2026-12-15",
+      "date_posted": "2026-12-10",
+      "why_relevant": "Owns the full post-contract seller journey from signature through go-live \u2014 directly mirrors Shreya's end-to-end vendor activation and time-to-go-live acceleration experience.",
+      "found_at": "2026-12-28",
       "source": "Claude Web Search"
     }
   ]
